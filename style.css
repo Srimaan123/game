@@ -1,13 +1,48 @@
 :root{
-    --bg-color: hsl(3,0%,10%);
+    --bg-color: hsl(204, 82%, 20%);
     --sec-color: hsl(from var(--bg-color) h s calc(l + 10));
+    --border: #6FD1D7;
+    --shadow: hsla(0,0%,0%,0.3);
+    --text: #5DF8D8;
 }
 .main{
     display: grid;
     grid-template-columns: 1fr 2fr;
-    grid-template-rows: 1fr 6fr;
+    grid-template-rows: 1fr 4fr;
 }
 .sidemenu{
     grid-row: span 2;
     background: var(--sec-color);
+}
+.header,.sidemenu,.dashboard{
+    box-shadow: 2px 2px 5px 1px var(--shadow);
+    animation: fadeIn 2s ease forwards;
+}
+.header{
+    animation-delay: 0s;
+}
+.sidemenu{
+    animation-delay: 0.6s;
+}
+.dashboard{
+    animation-delay: 1.2s;
+}
+.header ul li a{
+    text-decoration: none;
+    color: #5DF8D8;
+}
+.profile h4{
+    font-weight: 600;
+}
+@keyframes fadeIn{
+    0%{
+        opacity: 0;
+        scale: 0.05;
+        transform: translate(-200%);
+    }
+    100%{
+        opacity: 1;
+        scale: 1;
+        transform: translate(0%);
+    }
 }
