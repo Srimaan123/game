@@ -1,0 +1,13 @@
+:root{
+    --bg-color: hsl(3,0%,10%);
+    --sec-color: hsl(from var(--bg-color) h s calc(l + 10));
+}
+.main{
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    grid-template-rows: 1fr 6fr;
+}
+.sidemenu{
+    grid-row: span 2;
+    background: var(--sec-color);
+}
