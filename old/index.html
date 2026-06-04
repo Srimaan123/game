@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Webpage</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+    <div class="main bg-[var(--bg-color)] w-full h-dvh">
+        <div class="sidemenu rounded-xl m-4 border-1 border-[var(--border)]">
+            <div class="profile m-2 p-2 flex flex-col items-center">
+                <div class="profile-pic w-32 h-32 rounded-full bg-[var(--border)]"></div>
+                <h1 class="text-[#BBE1FA] text-2xl font-light">Srimaan</h1>
+                <h4 class="text-[#FFD41D] text-xl "><i class="fa-solid fa-crown text-[#FFD41D]"></i>PRO</h4>
+            </div>
+            <a href="#" class="flex justify-center w-full p-2 mb-2"><span class="inline-block p-2 rounded-xl bg-[transparent] hover:bg-[#3B7597] text-center text-[#BBE1FA] w-full text-xl">API</span></a>
+            <a href="#" class="flex justify-center w-full p-2 mb-2"><span class="inline-block p-2 rounded-xl bg-[transparent] hover:bg-[#3B7597] text-center text-[#BBE1FA] w-full text-xl">Import</span></a>
+            <a href="#" class="flex justify-center w-full p-2 mb-2"><span class="inline-block p-2 rounded-xl bg-[transparent] hover:bg-[#3B7597] text-center text-[#BBE1FA] w-full text-xl">License</span></a>
+            <a href="#" class="flex justify-center w-full p-2 mb-2"><span class="inline-block p-2 rounded-xl bg-[transparent] hover:bg-[#3B7597] text-center text-[#BBE1FA] w-full text-xl">Help</span></a>
+        </div>
+        <div class="header bg-[var(--sec-color)] mt-4 mr-4 rounded-xl border-1 border-[var(--border)] flex items-center">
+            <ul class="ul flex justify-around w-[80%]">
+                <li class="rounded-xl p-2 hover:bg-[#093C5D] "><a href="#">home</a></li>
+                <li class="rounded-xl p-2 hover:bg-[#093C5D] "><a href="#">Docs</a></li>
+                <li class="rounded-xl p-2 hover:bg-[#093C5D] "><a href="#">Sponsors</a></li>
+                <li class="rounded-xl p-2 hover:bg-[#093C5D] "><a href="#">Contributors</a></li>
+            </ul>
+        </div>
+        <div class="dashboard p-2 bg-[var(--sec-color)] mt-4 mr-4 mb-4 rounded-xl border-1 border-[var(--border)]">
+            <i class="rocket fa-solid fa-rocket text-5xl"></i>
+            <h1 class="h1 mt-[64px] text-4xl text-[var(--color)] font-bold text-center">Check Your Progress Here</h1>
+            <h1 class="h1 mb-[128px] mt-2 text-2xl text-center font-bold text-[var(--color2)]">With Our app</h1>
+            <div class="chart w-[90%] bg-[var(--bg-color)] p-4">
+                <p class="y-title">y-axis</p>
+                <div class="graph">
+                    <div class="scale absolute top-0 right-0">
+                        <h1>Scale</h1>
+                        <p class="scale-x"></p>
+                        <p class="scale-y"></p>
+                    </div>
+                    <div class="wrap flex flex-col items-center">
+                        <div class="info bg-[var(--sec-color)] p-2 rounded-2xl m-2 ">
+                            <p class="text-zinc-100">Red</p>
+                            <p class="value m-2 text-zinc-200"></p>
+                        </div>
+                        <div class="bar" id="bar1"></div>
+                    </div>
+                    <div class="wrap flex flex-col items-center">
+                        <div class="info bg-[var(--sec-color)] p-2 rounded-2xl m-2 ">
+                            <p class="text-zinc-100">Red</p>
+                            <p class="value m-2 text-zinc-200"></p>
+                        </div>
+                        <div class="bar" id="bar1"></div>
+                    </div>
+                    <div class="wrap flex flex-col items-center">
+                        <div class="info bg-[var(--sec-color)] p-2 rounded-2xl m-2 ">
+                            <p class="text-zinc-100">Red</p>
+                            <p class="value m-2 text-zinc-200"></p>
+                        </div>
+                        <div class="bar" id="bar1"></div>
+                    </div>
+                </div>
+                <p></p>
+                <p class="x-title">x-axis</p>
+            </div>
+        </div>
+    </div>
+    <script src="static/script.js"></script>
+</body>
+</html>

@@ -3,36 +3,42 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Webpage</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="static/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Yusei+Magic&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
 </head>
 <body>
-    <div class="main bg-[var(--bg-color)] w-full h-dvh">
-        <div class="sidemenu rounded-xl m-4 border-1 border-[var(--border)]">
-            <div class="profile m-2 p-2 flex flex-col items-center">
-                <div class="profile-pic w-32 h-32 rounded-full bg-[var(--border)]"></div>
-                <h1 class="text-[#BBE1FA] text-2xl font-light">Srimaan</h1>
-                <h4 class="text-[#FFD41D] text-xl "><i class="fa-solid fa-crown text-[#FFD41D]"></i>PRO</h4>
+    <div class="main flex w-full h-dvh p-6">
+        <div class="nav justify-between rounded-full bg-[rgba(255,255,255,0.3)] h-[3em] backdrop-blur-md p-2 flex items-center flex-row">
+            <div class="logo-wrap">
+                <h1 class="logo text-zinc-100 font-black text-2xl font-['Yusei Magic']">Escape</h1>
             </div>
-            <a href="#" class="flex justify-center w-full p-2 mb-2"><span class="inline-block p-2 rounded-xl bg-[transparent] hover:bg-[#3B7597] text-center text-[#BBE1FA] w-full text-xl">API</span></a>
-            <a href="#" class="flex justify-center w-full p-2 mb-2"><span class="inline-block p-2 rounded-xl bg-[transparent] hover:bg-[#3B7597] text-center text-[#BBE1FA] w-full text-xl">Import</span></a>
-            <a href="#" class="flex justify-center w-full p-2 mb-2"><span class="inline-block p-2 rounded-xl bg-[transparent] hover:bg-[#3B7597] text-center text-[#BBE1FA] w-full text-xl">License</span></a>
-            <a href="#" class="flex justify-center w-full p-2 mb-2"><span class="inline-block p-2 rounded-xl bg-[transparent] hover:bg-[#3B7597] text-center text-[#BBE1FA] w-full text-xl">Help</span></a>
-        </div>
-        <div class="header bg-[var(--sec-color)] mt-4 mr-4 rounded-xl border-1 border-[var(--border)] flex items-center">
-            <ul class="ul flex justify-around w-[80%]">
-                <li class="rounded-xl p-2 hover:bg-[#093C5D] "><a href="#">home</a></li>
-                <li class="rounded-xl p-2 hover:bg-[#093C5D] "><a href="#">Docs</a></li>
-                <li class="rounded-xl p-2 hover:bg-[#093C5D] "><a href="#">Sponsors</a></li>
-                <li class="rounded-xl p-2 hover:bg-[#093C5D] "><a href="#">Contributors</a></li>
+            <ul class="flex items-center gap-6">
+                    <li class="p-2"><a href="#" class="text-xl text-sky-200 hover:text-sky-400 font-['fredoka']">home</a></li>
+                    <li class="p-2"><a href="#" class="text-xl text-sky-200 hover:text-sky-400 font-['fredoka']">contact</a></li>
+                    <li class="p-2"><a href="#" class="text-xl text-sky-200 hover:text-sky-400 font-['fredoka']">pricing</a></li>
             </ul>
+            <div class="search-wrap flex items-center ">
+                <i class="fa-solid fa-search w-4 p-1 absolute text-white"></i>
+                <input type="text" name="search" id="" class="p-1 pl-6 text-white outline-0 bg-[rgba(255,255,255,0.15)] rounded-full ">
+            </div>
         </div>
-        <div class="dashboard bg-[var(--sec-color)] mt-4 mr-4 mb-4 rounded-xl border-1 border-[var(--border)]">
-            
+        <div class="dashboard p-2">
+            <h1 class="hero text-[#F8FAFC] font-black w-full text-5xl text-center capitalize mt-8">want a peaceful life?</h1>
+            <h4 class="sub-hero text-zinc-200 text-center text-3xl font-medium mt-2">Relieve stress and be happy with <span class="magic text-zinc-200 font-black">ESCAPE</span></h4>
+            <p class="font-['fredoka'] text-xl text-zinc-100 font-light p-2 w-6/12 ml-[25%] mt-4">ESCAPE enables you to take a break in your life and explore the real meaning of life</p>
+            <div class="btn-wrap w-full flex justify-center"><button class="border-0 bg-zinc-100 p-2 font-['Inter'] mt-4 rounded-xl " onclick="getLocation()">Take a trip</button></div>
+            <p id="display-status" class="text-center text-zinc-100"></p>
+            <p id="display-coordinates" class="text-center text-zinc-100"></p>
         </div>
     </div>
+    <script src="static/script.js"></script>
 </body>
 </html>
